@@ -11,6 +11,8 @@
 
 4. 确保格式正确后，增加 `auto invited` label。系统自动发送邀请，并评论提醒申请人。
 
+![](https://user-images.githubusercontent.com/29775873/98194170-b2f6c800-1f59-11eb-8181-919b049d8977.png)
+
 ### ref:
 
 - https://github.com/zoo-js/zoo/issues/48
