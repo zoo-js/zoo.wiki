@@ -9,7 +9,7 @@
   - email：英文冒号后加空格，加邮箱
   - pets：数字后加英文句号，加 pet 英文简称
 
-PS：当申请人填写信息无法辨认时，可增加 `need accurate info` label。系统自动评论。
+> PS：当申请人填写信息无法辨认时，可增加 `need accurate info` label。系统自动评论提醒申请人。
 
 4. 确保格式正确后，增加 `auto invited` label。系统自动发送邀请，并评论提醒申请人。
 
