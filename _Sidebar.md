@@ -1,1 +1,1 @@
-- [Home](/zoo-js/zoo/home)
+- [**Home**](/zoo-js/zoo/wiki)
