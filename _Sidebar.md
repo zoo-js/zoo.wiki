@@ -1,2 +1,2 @@
 - [**Home**](/zoo-js/zoo/wiki)
-- [**Auto invite**](/zoo-js/zoo/wiki/)
+- [**Auto invite**](/zoo-js/zoo/wiki/Auto-invite)
