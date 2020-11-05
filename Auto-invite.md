@@ -20,3 +20,4 @@
 - https://github.com/zoo-js/zoo/issues/48
 - https://github.com/zoo-js/zoo/issues/50
 - https://github.com/zoo-js/zoo/issues/51
+- https://github.com/zoo-js/zoo/issues/54
