@@ -9,30 +9,3 @@ Welcome to the zoo wiki!
 <div align="center">
   以萌宠为生态，建立一个可爱、欢乐萌萌哒游乐园。
 </div>
-
-
-## 🍭 项目
-
-- 领养
-  - 地址：https://github.com/zoo-js/zoo
-  - 线上预览领取：https://zoo-js.github.io/zoo-issue-helper/
-
-- 数据
-  - 数据存储：https://github.com/zoo-js/zoo-data
-  - 人员 Charts 展示：https://github.com/zoo-js/zoo-charts
-
-- 工具
-
-- 知识
-
-- 资讯
-
-- 娱乐
-  - 消消乐
-  - 连连看
-  - 魔方：https://github.com/zoo-js/3dcube
-  - 拼图
-  - 华容道
-  - 记忆翻牌
-  - 推箱子
-
