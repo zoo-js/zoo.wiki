@@ -1,2 +1,3 @@
 - [**Home**](/zoo-js/zoo/wiki)
-- [**Auto invite**](/zoo-js/zoo/wiki/Auto-invite)
+- Labels 说明
+   - [**Auto invite**](/zoo-js/zoo/wiki/Auto-invite)
