@@ -1,3 +1,5 @@
 - [**Home**](/zoo-js/zoo/wiki)
 - Labels 说明
-   - [**Auto invite**](/zoo-js/zoo/wiki/Auto-invite)
+   - [**auto invite**](/zoo-js/zoo/wiki/auto-invite)
+- Script 说明
+   - [**update-readme**](/zoo-js/zoo/wiki/update-readme)
