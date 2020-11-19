@@ -1,7 +1,7 @@
 - [**Home**](/zoo-js/zoo/wiki)
 - Labels 说明
    - [**auto invite**](/zoo-js/zoo/wiki/auto-invite)
-   - [**need accurate-info**](/zoo-js/zoo/wiki/need-accurate-info)
+   - [**need accurate info**](/zoo-js/zoo/wiki/need-accurate-info)
 - Script 说明
    - [**update-readme**](/zoo-js/zoo/wiki/update-readme)
    - 其他 Script 供 GitHub Actions 调用。非主动。
