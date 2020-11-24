@@ -3,5 +3,6 @@
    - [**auto invite**](/zoo-js/zoo/wiki/auto-invite)
    - [**need accurate info**](/zoo-js/zoo/wiki/need-accurate-info)
 - Script 说明
-   - [**update-readme**](/zoo-js/zoo/wiki/update-readme)
+   - [**update readme**](/zoo-js/zoo/wiki/update-readme)
+   - [**update fork**](/zoo-js/zoo/wiki/update-fork)
    - 其他 Script 供 GitHub Actions 调用。非主动。
