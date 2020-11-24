@@ -1,3 +1,4 @@
+## 现已全部增加 Actions 自动化处理。
 ### 说明
 当管理人员发现申请人填写信息不清晰完整，无法辨认时，可增加 `need accurate info` label。
 
